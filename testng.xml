@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DemoQASuite">
+    <test name="AllDemoQATests">
+        <classes>
+            <!-- existing tests -->
+            <class name="com.DemoQA.textBoxTest"/>
+            <class name="com.DemoQA.checkBoxTest"/>
+            <class name="com.DemoQA.radioButtonTest"/>
+            <class name="com.DemoQA.buttonsTest"/>
+            <class name="com.DemoQA.linksTest"/>
+            <class name="com.DemoQA.brokenLinksTest"/>
+            <class name="com.DemoQA.uploadDownloadTest"/>
+            <class name="com.DemoQA.dynamicPropertiesTest"/>
+            <!-- Forms through Interactions -->
+            <class name="com.DemoQA.formsTest"/>
+            <class name="com.DemoQA.alertsFrameWindowsTest"/>
+            <class name="com.DemoQA.widgetsTest"/>
+            <class name="com.DemoQA.datePickerTest"/>
+            <class name="com.DemoQA.interactionsTest"/>
+        </classes>
+    </test>
+</suite>
