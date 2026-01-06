@@ -38,4 +38,3 @@ public class brokenLinksTest {
     @AfterClass
     public void tearDown() { if (driver != null) driver.quit(); }
 }
-
